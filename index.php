@@ -6,7 +6,7 @@
     <title>Agenda de Eventos ETEC</title>
 </head>
 <body>
-    <h1>Agenda de Eventos da ETEC</h1>
+    <h1>Agenda de Eventos da ETEC Yuri Kanashiro</h1>
     
     <p><a href="get.php">Consultar Eventos (GET)</a></p>
     
